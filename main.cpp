@@ -231,5 +231,9 @@ int main() {
 	MyClass mc2;
 
 	cout << "MyClass::count: " << MyClass::getCount() << endl;
+	cout << "MyClass::count: " << MyClass::getCount() << endl;
+	cout << "MyClass::count: " << MyClass::getCount() << endl;
+	cout << "MyClass::count: " << MyClass::getCount() << endl;
+
 	return 0;
 }

@@ -14,5 +14,5 @@ MyClass::~MyClass() {
 }
 
 int MyClass::getCount() {
-	return MyClass::count;
+	return count;
 }
